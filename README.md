@@ -1,56 +1,71 @@
-# EduManage – Full-Stack Student Management System
+Task 1 : Student Management System 
 
-## Technology stack
-- Next.js (React framework and application routes)
-- Node.js (runtime for Next.js server and API routes)
+# EduManage – Student Management System
+
+## Project Overview
+EduManage is a full-stack Student Management System designed to help educational institutions manage student records, attendance, examinations, and fee records through a single dashboard.
+
+## Features
+- Dashboard with student statistics
+- Add, edit, delete and search students
+- Student attendance management
+- Examination records management
+- Fee records and balance calculation
+- Responsive user interface
+- Database integration
+
+## Technology Stack
+- Next.js
+- React.js
+- Node.js
 - TypeScript
-- Tailwind CSS 4
+- Tailwind CSS
 - PostgreSQL
 - Prisma ORM
 
-## Features
-- Dashboard overview
-- Student CRUD: create, list, edit, delete and search
-- Attendance: date-based present/absent records
-- Examinations: create and delete exam records
-- Fees: create/update fee records and calculate balances
-- Responsive dashboard UI
+## Installation & Setup
 
-## Requirements
-- Node.js 20.9 or later
-- PostgreSQL installed and running
-- VS Code
+1. Clone or download the project.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Install dependencies:
 
-## Setup in VS Code (Windows)
-1. Extract the project ZIP and open the `EduManage_FullStack` folder in VS Code.
-2. Open Terminal > New Terminal.
-3. Install packages:
-   ```bash
-   npm install
-   ```
-4. Create a PostgreSQL database named `edumanage` using pgAdmin or psql.
-5. Copy `.env.example` to `.env` and replace `YOUR_PASSWORD` with your PostgreSQL password:
-   ```env
-   DATABASE_URL="postgresql://postgres:YOUR_PASSWORD@localhost:5432/edumanage?schema=public"
-   ```
-6. Create database tables and generate Prisma Client:
-   ```bash
-   npx prisma migrate dev --name init
-   npx prisma generate
-   ```
-7. Start the development server:
-   ```bash
-   npm run dev
-   ```
-8. Open http://localhost:3000
+```bash
+npm install
+```
 
-## Important
-This is a functional academic starter project, not a production-hardened school information system. Authentication/authorization, role-specific access, input hardening, audit logs, backups and deployment configuration still need to be added before real institutional use. Do not use real student personal data for a public demo.
+5. Create a PostgreSQL database named `edumanage`.
+6. Create a `.env` file and add your database connection:
 
-## API routes
-- GET/POST `/api/students`
-- PUT/DELETE `/api/students/:id`
-- GET/POST `/api/attendance`
-- GET/POST `/api/exams`
-- DELETE `/api/exams/:id`
-- GET/POST `/api/fees`
+```env
+DATABASE_URL="postgresql://postgres:YOUR_PASSWORD@localhost:5432/edumanage?schema=public"
+```
+
+7. Run database migration:
+
+```bash
+npx prisma migrate dev --name init
+npx prisma generate
+```
+
+8. Start the development server:
+
+```bash
+npm run dev
+```
+
+9. Open in browser:
+
+http://localhost:3000
+
+## Project Purpose
+The main purpose of EduManage is to simplify educational administration by managing student information, attendance, examinations, and fees digitally.
+
+## Future Improvements
+- Login and authentication system
+- Separate admin and teacher dashboards
+- Student performance reports
+- Online fee payment integration
+
+## Author
+Developed as an internship project.
